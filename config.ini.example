@@ -1,0 +1,14 @@
+[magento_db]
+host     = your-magento-db-host.example.com
+port     = 3306
+database = your_magento_database
+user     = your_username
+
+[ssh_tunnel]
+host        = your-bastion-host.example.com
+port        = 22
+username    = your_ssh_username
+private_key = C:\Users\yourname\path\to\private_key
+
+[sharepoint]
+file_url = https://your-sharepoint-tenant.sharepoint.com/path/to/file.xlsx
